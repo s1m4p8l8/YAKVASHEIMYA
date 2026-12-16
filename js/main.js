@@ -17,6 +17,25 @@
       .observe(sentinel);
   }
 
+  /* ---------- Мобільне меню ---------- */
+  const menuBtn = $('.menu-btn');
+  const siteNav = $('#site-nav');
+  if (menuBtn && siteNav) {
+    const setMenu = open => {
+      siteNav.classList.toggle('is-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Закрити меню' : 'Відкрити меню');
+    };
+    menuBtn.addEventListener('click', () => setMenu(!siteNav.classList.contains('is-open')));
+    siteNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && siteNav.classList.contains('is-open')) { setMenu(false); menuBtn.focus(); }
+    });
+    document.addEventListener('click', e => {
+      if (siteNav.classList.contains('is-open') && !e.target.closest('#site-nav, .menu-btn')) setMenu(false);
+    });
+  }
+
   /* ---------- Активний пункт меню ---------- */
   const navLinks = [...$$('[data-spy] a[href^="#"]')];
   const sections = [...new Set(navLinks.map(a => $(a.getAttribute('href'))).filter(Boolean))];
