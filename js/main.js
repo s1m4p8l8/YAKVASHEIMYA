@@ -18,8 +18,8 @@
   }
 
   /* ---------- Активний пункт меню ---------- */
-  const navLinks = [...$$('.nav a[href^="#"]')];
-  const sections = navLinks.map(a => $(a.getAttribute('href'))).filter(Boolean);
+  const navLinks = [...$$('[data-spy] a[href^="#"]')];
+  const sections = [...new Set(navLinks.map(a => $(a.getAttribute('href'))).filter(Boolean))];
   if (sections.length && 'IntersectionObserver' in window) {
     const navObserver = new IntersectionObserver(entries => {
       entries.forEach(entry => {
