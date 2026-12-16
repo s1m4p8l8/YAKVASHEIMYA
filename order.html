@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Замовлення — CodeWave Studio</title>
+<meta name="description" content="Конструктор замовлення CodeWave Studio — сайти, вебзастосунки, боти й автоматизація.">
+<meta name="theme-color" content="#08090f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%237c6cff'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='white' text-anchor='middle'%3ECW%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- SVG-спрайт іконок: один раз у документі, далі <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14h4M8 17h7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Перейти до вмісту</a>
+
+<header class="site-header" id="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="CodeWave Studio — на головну">
+      <span class="logo__mark" aria-hidden="true">CW</span>CodeWave <span>Studio</span>
+    </a>
+    <nav class="nav" aria-label="Головна навігація">
+      <a href="index.html">Головна</a>
+      <a href="#services">Послуги</a>
+      <a href="#process">Процес</a>
+      <a href="#prices">Тарифи</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--primary btn--sm" href="#order">Залишити заявку</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <span class="hero__badge"><b>Digital</b> Сайти · Вебзастосунки · Боти</span>
+        <h1 id="hero-title">Твоя ідея.<br><span class="gradient-text">Наш цифровий результат.</span></h1>
+        <p class="lead">Створюємо сучасні сайти, вебзастосунки, Telegram-боти та автоматизацію. Обери напрям, розкажи про задачу — і ми підготуємо рішення під твій проєкт.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#order">Обговорити проєкт <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#prices">Переглянути тарифи</a>
+        </div>
+        <ul class="hero__trust">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Індивідуальний підхід</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Адаптивний дизайн</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Підтримка після запуску</li>
+        </ul>
+      </div>
+
+      <aside class="card hero-panel" aria-label="Етапи роботи">
+        <div class="hero-panel__top" aria-hidden="true"><i></i><i></i><i></i><span>codewave/project</span></div>
+        <div class="hero-panel__body">
+          <h2>Від задуму до запуску</h2>
+          <p>Прозорий процес на кожному етапі.</p>
+          <ul class="progress-list">
+            <li><span class="num">01</span>Аналіз задачі та ТЗ<svg class="ok" aria-hidden="true"><use href="#i-check"/></svg></li>
+            <li><span class="num">02</span>UI-дизайн і розробка<svg class="ok" aria-hidden="true"><use href="#i-check"/></svg></li>
+            <li><span class="num">03</span>Запуск і підтримка<svg class="ok" aria-hidden="true"><use href="#i-check"/></svg></li>
+          </ul>
+          <p class="muted" style="margin-top:18px;font-size:.82rem">Навчальна демонстрація сервісу CodeWave Studio.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ПОСЛУГИ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-head">
+        <span class="eyebrow">Що ми робимо</span>
+        <h2 id="services-title">Цифрові послуги для розвитку</h2>
+        <p>Допомагаємо перетворити ідею на зрозумілий і зручний цифровий продукт.</p>
+      </div>
+      <div class="services">
+        <article class="card service reveal">
+          <div class="service__icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+          <h3>Розробка сайтів</h3>
+          <p>Лендінги, сайти компаній, портфоліо та інтернет-магазини з адаптацією під смартфони.</p>
+        </article>
+        <article class="card service reveal">
+          <div class="service__icon"><svg aria-hidden="true"><use href="#i-bot"/></svg></div>
+          <h3>Боти та автоматизація</h3>
+          <p>Telegram-боти для заявок, консультацій, повідомлень і автоматизації повторюваних дій.</p>
+        </article>
+        <article class="card service reveal">
+          <div class="service__icon"><svg aria-hidden="true"><use href="#i-app"/></svg></div>
+          <h3>Вебзастосунки</h3>
+          <p>Інтерактивні кабінети, калькулятори, форми та інструменти для роботи з клієнтами.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ПРОЦЕС -->
+    <section class="section section--tight" id="process" aria-labelledby="process-title">
+      <div class="section-head">
+        <span class="eyebrow">Шлях клієнта</span>
+        <h2 id="process-title">Як відбувається замовлення</h2>
+        <p>Сценарій: власник малого бізнесу хоче отримати сайт для презентації своїх послуг.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal"><h3>Знайомство</h3><p>Клієнт переходить із головної сторінки або соцмереж.</p></li>
+        <li class="step reveal"><h3>Вибір</h3><p>Переглядає послуги, склад робіт, тарифи та строки.</p></li>
+        <li class="step reveal"><h3>Заявка</h3><p>Обирає тип проєкту й залишає контактні дані.</p></li>
+        <li class="step reveal"><h3>Уточнення</h3><p>Команда зв’язується з клієнтом і погоджує ТЗ.</p></li>
+      </ol>
+    </section>
+
+    <!-- ТАРИФИ -->
+    <section class="section" id="prices" aria-labelledby="prices-title">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Прозорі умови</span>
+        <h2 id="prices-title">Оберіть формат співпраці</h2>
+        <p>Приклад навчальних пакетів для розробки сайту. Остаточна ціна залежить від технічного завдання.</p>
+      </div>
+      <div class="pricing">
+        <article class="card plan reveal">
+          <div class="plan__head"><span class="plan__tag">Для старту</span></div>
+          <h3>Website Start</h3>
+          <div class="plan__price"><strong>12 000</strong><span>грн</span></div>
+          <p class="plan__desc">Компактний сайт для презентації послуги або невеликого бізнесу.</p>
+          <ul class="plan__list">
+            <li>До 5 основних блоків</li>
+            <li>Адаптивна версія для телефона</li>
+            <li>Форма зворотного зв’язку (демо)</li>
+            <li>Базова SEO-структура</li>
+            <li>Одне коло правок</li>
+            <li>Орієнтовно 7–10 робочих днів</li>
+          </ul>
+          <button class="btn btn--block" type="button" data-package="Website Start">Обрати Start</button>
+        </article>
+        <article class="card plan plan--featured reveal">
+          <div class="plan__head"><span class="plan__tag">Розширений пакет</span><span class="plan__badge">Популярний</span></div>
+          <h3>Website Pro</h3>
+          <div class="plan__price"><strong>20 000</strong><span>грн</span></div>
+          <p class="plan__desc">Багатосторінковий сайт із розширеним функціоналом.</p>
+          <ul class="plan__list">
+            <li>До 8 сторінок</li>
+            <li>Індивідуальний UI-дизайн</li>
+            <li>Інтерактивні елементи та калькулятор</li>
+            <li>Адаптивність для різних екранів</li>
+            <li>Два кола правок</li>
+            <li>Орієнтовно 12–18 робочих днів</li>
+          </ul>
+          <button class="btn btn--primary btn--block" type="button" data-package="Website Pro">Обрати Pro</button>
+        </article>
+      </div>
+      <p class="pricing-note">Потрібен бот чи вебзастосунок? Оберіть «Потрібна консультація» у формі нижче.</p>
+    </section>
+
+    <!-- ЗАЯВКА -->
+    <section class="section" id="order" aria-labelledby="order-title">
+      <div class="order">
+        <div class="order__aside">
+          <span class="eyebrow">Почнімо співпрацю</span>
+          <h2 id="order-title">Залишити заявку</h2>
+          <p>Заповни форму — у навчальному режимі вона перевірить введені дані, але не надсилатиме їх на сервер.</p>
+          <ul class="order__points">
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Відповідь протягом дня</strong><span>Зв’яжемося, щоб уточнити деталі.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-chat"/></svg><div><strong>Безкоштовна консультація</strong><span>Допоможемо обрати оптимальний формат.</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-shield"/></svg><div><strong>Дані не передаються</strong><span>Демо-режим: перевірка відбувається лише у браузері.</span></div></li>
+          </ul>
+        </div>
+
+        <form class="card form" id="order-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Ваше ім’я <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="f-name" name="name" autocomplete="name" required minlength="2" placeholder="Наприклад, Дмитро" aria-describedby="f-name-err">
+              <span class="field__error" id="f-name-err"></span>
+            </div>
+            <div class="field">
+              <label for="f-email">Email для зв’язку <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="name@example.com" aria-describedby="f-email-err">
+              <span class="field__error" id="f-email-err"></span>
+            </div>
+            <div class="field">
+              <label for="project-type">Тип проєкту <span class="req" aria-hidden="true">*</span></label>
+              <select class="input" name="type" id="project-type" required aria-describedby="project-type-err">
+                <option value="">Оберіть послугу</option>
+                <option>Сайт або лендінг</option>
+                <option>Вебзастосунок</option>
+                <option>Telegram-бот</option>
+                <option>Автоматизація</option>
+              </select>
+              <span class="field__error" id="project-type-err"></span>
+            </div>
+            <div class="field">
+              <label for="package">Пакет <span class="req" aria-hidden="true">*</span></label>
+              <select class="input" name="package" id="package" required aria-describedby="package-err">
+                <option value="">Оберіть пакет</option>
+                <option>Website Start</option>
+                <option>Website Pro</option>
+                <option>Потрібна консультація</option>
+              </select>
+              <span class="field__error" id="package-err"></span>
+            </div>
+            <div class="field field--full">
+              <label for="f-details">Коротко про вашу ідею</label>
+              <textarea class="input" id="f-details" name="details" rows="4" placeholder="Який результат ви хочете отримати?"></textarea>
+            </div>
+          </div>
+          <div class="form__footer">
+            <p class="form__hint">Поля з <span style="color:var(--accent-2)">*</span> обов’язкові для заповнення.</p>
+            <button class="btn btn--primary" type="submit">Перевірити заявку <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <output class="form-status" id="form-status" role="status" aria-live="polite"></output>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">Поширені запитання</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Чи можна замовити не сайт, а Telegram-бота?</summary><p>Так. Оберіть у формі «Telegram-бот» і коротко опишіть потрібні функції. Вартість такого проєкту визначається після уточнення завдання.</p></details>
+        <details><summary>Що потрібно підготувати перед початком?</summary><p>Бажано мати опис цілі проєкту, приклади сайтів, тексти, логотип і матеріали. Якщо чогось немає, склад матеріалів можна узгодити окремо.</p></details>
+        <details><summary>Коли буде відома остаточна ціна?</summary><p>Після обговорення задачі та погодження технічного завдання. Ціни на цій сторінці є навчальним прикладом тарифів.</p></details>
+      </div>
+    </section>
+
+    <!-- КАЛЬКУЛЯТОР -->
+    <section class="section" id="calc" aria-labelledby="calc-title">
+      <div class="section-head">
+        <span class="eyebrow">Розрахунок для команди</span>
+        <h2 id="calc-title">Маржинальність тарифу Website Start</h2>
+        <p>Навчальна модель витрат на одне замовлення. Зміни значення, щоб побачити, як змінюється маржинальний дохід.</p>
+      </div>
+      <div class="calc">
+        <div class="card calc__inputs">
+          <div class="field">
+            <label for="sale">Ціна продажу</label>
+            <div class="input-affix"><input class="input" id="sale" type="number" inputmode="decimal" min="0.01" step="0.01" value="12000"><span>грн</span></div>
+          </div>
+          <div class="field">
+            <label for="cost">Змінні витрати</label>
+            <div class="input-affix"><input class="input" id="cost" type="number" inputmode="decimal" min="0" step="0.01" value="6900"><span>грн</span></div>
+          </div>
+          <p class="muted">Змінні витрати: 20 годин роботи × 300 грн = 6 000 грн; ресурси та комісії — 900 грн. Постійні витрати й податки враховуються окремо.</p>
+        </div>
+        <div class="card calc__result" aria-live="polite">
+          <p class="calc__label">Маржинальний дохід</p>
+          <strong class="calc__value" id="gain">5 100 грн</strong>
+          <div class="meter" aria-hidden="true"><div class="meter__fill" id="meter"></div></div>
+          <div class="meter__legend" aria-hidden="true"><span>0%</span><span>Маржинальність</span><span>100%</span></div>
+          <dl class="metrics">
+            <div class="metric"><dt>Маржинальність</dt><dd id="margin">42,5%</dd></div>
+            <div class="metric"><dt>Націнка на змінні витрати</dt><dd id="markup">73,9%</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="note"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Формули: маржинальний дохід = ціна − змінні витрати; маржинальність = маржинальний дохід ÷ ціна × 100%; націнка = маржинальний дохід ÷ змінні витрати × 100%. Це не чистий прибуток.</span></p>
+    </section>
+
+    <!-- КОМЕРЦІЙНА ПРОПОЗИЦІЯ -->
+    <section class="section section--tight" aria-labelledby="offer-title">
+      <div class="section-head">
+        <span class="eyebrow">Комерційна пропозиція</span>
+        <h2 id="offer-title">Рішення для вашого бізнесу</h2>
+      </div>
+      <div class="card proposal">
+        <p>CodeWave Studio пропонує розробку адаптивного сайту для презентації вашої компанії та її послуг. Пакет Website Start містить до п’яти основних блоків, мобільну версію, форму зворотного зв’язку та базову SEO-структуру. Вартість навчального пакета становить 12 000 грн, орієнтовний строк виконання — 7–10 робочих днів після погодження технічного завдання й отримання матеріалів. До пакета входить одне коло правок; додаткові функції та роботи погоджуються окремо. Щоб розпочати, оберіть пакет і залиште заявку у формі на сторінці.</p>
+        <dl class="proposal__facts">
+          <div><dt>Вартість</dt><dd>12 000 грн</dd></div>
+          <div><dt>Строк</dt><dd>7–10 робочих днів</dd></div>
+          <div><dt>Правки</dt><dd>1 коло</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ТЕСТУВАННЯ -->
+    <section class="section" aria-labelledby="report-title">
+      <div class="section-head">
+        <span class="eyebrow">Приймальне тестування</span>
+        <h2 id="report-title">Протокол перевірки сторінки</h2>
+        <p>План тестів для локальної версії. Фактичні перевірки публічного URL, Lighthouse та валідаторів потрібно виконати після розміщення сайту.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Таблиця тестів (прокручується горизонтально)">
+        <table class="table">
+          <thead><tr><th scope="col">ID</th><th scope="col">Перевірка</th><th scope="col">Очікуваний результат</th><th scope="col">Статус</th></tr></thead>
+          <tbody>
+            <tr><td>T01</td><td>Перевірка структури HTML/CSS та консолі браузера.</td><td>Немає критичних помилок розмітки, стилів і JavaScript.</td><td><span class="badge badge--todo">Потрібно виконати</span></td></tr>
+            <tr><td>T02</td><td>Перехід із меню до тарифів і форми, кнопки вибору пакета.</td><td>Посилання ведуть до відповідних секцій; пакет автоматично з’являється у формі.</td><td><span class="badge badge--ok">Передбачено в коді</span></td></tr>
+            <tr><td>T03</td><td>Надсилання порожньої форми, некоректного та коректного email.</td><td>Порожні й некоректні дані блокуються; коректні показують тестове повідомлення.</td><td><span class="badge badge--ok">Передбачено в коді</span></td></tr>
+            <tr><td>T04</td><td>Перегляд на ширині 390, 768 і 1440 px.</td><td>Блоки перебудовуються, текст і форма залишаються читабельними.</td><td><span class="badge badge--todo">Потрібно виконати</span></td></tr>
+            <tr><td>T05</td><td>Навігація клавішами Tab, Shift+Tab та Enter.</td><td>Усі посилання, кнопки й поля доступні з клавіатури; фокус помітний.</td><td><span class="badge badge--ok">Передбачено в коді</span></td></tr>
+            <tr><td>T06</td><td>Перевірка Lighthouse та найбільших ресурсів.</td><td>Зафіксувати оцінки й умови вимірювання після публікації.</td><td><span class="badge badge--todo">Потрібно виконати</span></td></tr>
+            <tr><td>T07</td><td>Перевірка HTTPS та каналу отримання заявок.</td><td>Для реального запуску потрібні HTTPS і підключений серверний канал приймання.</td><td><span class="badge badge--off">Не підключено — демо</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Важливо: форма зараз працює в демонстраційному режимі та не надсилає персональні дані. Для реального приймання заявок потрібен сервер або погоджений сервіс форм.</span></p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <span><strong style="color:var(--text)">CodeWave Studio</strong> · Від ідеї до цифрового продукту.</span>
+    <a href="index.html">← Повернутися на головну</a>
+  </div>
+</footer>
+
+</body>
+</html>
